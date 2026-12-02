@@ -1,8 +1,8 @@
 # The agent builds a game from one prompt
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff2e88)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node 22](https://img.shields.io/badge/Node-22-green)](https://nodejs.org/)
+[![make.fun · post-x-the-agent-builds-a-game-from-20261202-0800](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
+[![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/sibetzy07/post-x-agent-builds-game-20261202-rektc/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
+[![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/sibetzy07/post-x-agent-builds-game-20261202-rektc/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
 
 An entry for the make.fun bounty [The agent builds a game from one prompt](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800) ($100, top 50 share the rewards).
 
